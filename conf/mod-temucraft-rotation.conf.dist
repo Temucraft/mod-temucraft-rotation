@@ -1,0 +1,51 @@
+[worldserver]
+
+###################################################################################################
+# mod-temucraft-rotation
+#
+# Sends the Hekili (Temucraft) addon what the 3.3.5 client can't tell it: total haste, the number of
+# enemies fighting you or your group per range, and the time to die of nearby enemies. Only players
+# whose addon asks get the messages.
+###################################################################################################
+#
+#    Temucraft.Rotation.Enable
+#        Description: Answer the addon.
+#        Default:     1
+#
+#    Temucraft.Rotation.Interval
+#        Description: Milliseconds between messages while the player is in combat (200 at least).
+#        Default:     500
+#
+#    Temucraft.Rotation.IdleInterval
+#        Description: Milliseconds between messages out of combat.
+#        Default:     3000
+#
+#    Temucraft.Rotation.Range
+#        Description: Yards searched for enemies (5-100).
+#        Default:     40
+#
+#    Temucraft.Rotation.Ranges
+#        Description: The ranges, in yards, an enemy count is sent for (12 at most). The addon uses the
+#                     smallest one that covers its own range setting.
+#        Default:     "5 8 10 15 20 30 40"
+#
+#    Temucraft.Rotation.TimeToDie.Window
+#        Description: Milliseconds of health history used for the time to die.
+#        Default:     10000
+#
+#    Temucraft.Rotation.TimeToDie.MinWindow
+#        Description: Milliseconds of history needed before a time to die is sent.
+#        Default:     1500
+#
+#    Temucraft.Rotation.TimeToDie.Max
+#        Description: Enemies per time to die message (1-10), the target first, then the closest.
+#        Default:     10
+
+Temucraft.Rotation.Enable = 1
+Temucraft.Rotation.Interval = 500
+Temucraft.Rotation.IdleInterval = 3000
+Temucraft.Rotation.Range = 40
+Temucraft.Rotation.Ranges = "5 8 10 15 20 30 40"
+Temucraft.Rotation.TimeToDie.Window = 10000
+Temucraft.Rotation.TimeToDie.MinWindow = 1500
+Temucraft.Rotation.TimeToDie.Max = 10
